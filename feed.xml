@@ -14,8 +14,17 @@
     </image>
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 19 Nov 2026 14:37:15 +1100</lastBuildDate>
-        <item>
+    <lastBuildDate>Wed, 25 Nov 2026 09:07:12 +1100</lastBuildDate>
+                <item>
+          <title>Sean Foo — US Panic Returns: It's STILL Crashing as China BLOCKS Nvidia Chip Imports (2026-11-24)</title>
+          <description>Raw episode from Sean Foo's YouTube channel (published 24 Nov 2026): US panic returns as markets keep selling off, while China blocks Nvidia chip imports — Sean Foo on what the renewed selloff and the export escalation mean for Nvidia, tech stocks and the market. Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/SuFcvtMeu4o</description>
+          <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-us-panic-returns-china-blocks-nvidia-2026-11-24.mp3" type="audio/mpeg" length="7683386" />
+          <pubDate>Wed, 25 Nov 2026 09:07:12 +1100</pubDate>
+          <itunes:duration>960</itunes:duration>
+          <guid>sean-foo-us-panic-returns-china-blocks-nvidia-2026-11-24</guid>
+        </item>
+
+<item>
           <title>Sean Foo — Jensen Huang BACK as Nvidia CEO after Trump Intervenes; China Dumps $26.8B US Bonds (2026-11-24)</title>
           <description>Raw episode from Sean Foo's YouTube channel (published 23 Nov 2026): Jensen Huang is BACK as Nvidia CEO after Trump intervenes, while China dumps $26.8B in US bonds — Sean Foo breaks down what this means for tech stocks, the chip war and the markets. Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/DC0OWXWINBE</description>
           <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-jensen-huang-back-nvidia-ceo-china-bonds-2026-11-24.mp3" type="audio/mpeg" length="8023704" />
