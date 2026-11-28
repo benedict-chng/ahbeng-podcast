@@ -14,8 +14,16 @@
     </image>
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 28 Nov 2026 12:16:01 +1100</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 13:14:46 +1100</lastBuildDate>
         <item>
+      <title>觀點 — '26.11.26【觀點│亮劍台灣】EP197 美台鷹派重挫 黃仁勳綠翻車 (2026-11-26)</title>
+      <description>Raw episode from 觀點's YouTube channel (published 26 Nov 2026): 主持人：郭正亮 主題：美台鷹派重挫 黃仁勳綠翻車 節目直播時間：週四 早上11點30分 本集播出日期：2026.11.26 郭正亮【觀點】直播： 週一 11點30分【亮點交鋒】談國際 週四 11點30分【亮劍台灣】談台灣 #郭正亮 #亮劍台灣 #觀點 ----- 按讚【觀點】FB：https://www.facebook.com/AllTheBestViewpoint 訂閱【觀點】YouTube頻道：https://www.youtube.com/c/觀點 Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/Gtn6PsoFtsE</description>
+      <enclosure url="https://media.ahbeng.xyz/episodes/-26-11-26-ep197-2026-11-26.mp3" type="audio/mpeg" length="37937780" />
+      <pubDate>Sat, 28 Nov 2026 13:14:46 +1100</pubDate>
+      <itunes:duration>4742</itunes:duration>
+      <guid>-26-11-26-ep197-2026-11-26</guid>
+    </item>
+    <item>
       <title>觀點 — '26.11.26【觀點│正經龍鳳配】投票前，認識民進黨的「七宗罪」！ (2026-11-26)</title>
       <description>Raw episode from 觀點's YouTube channel (published 26 Nov 2026): 主持人：唐湘龍 ╳ 陳鳳馨 主題：投票前，認識民進黨的「七宗罪」！ 節目直播時間：週一、週四 早上9點30分 本集播出日期：2026.11.26 #正經龍鳳配 #陳鳳馨 #唐湘龍 ​⁠@News98 @飛碟電台uforadio ----- 按讚【觀點】FB：https://www.facebook.com/AllTheBestViewpoint 訂閱【觀點】YouTube頻道：https://www.youtube.com/c/觀點 Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/QQ1XlT8Ly2I</description>
       <enclosure url="https://media.ahbeng.xyz/episodes/-26-11-26-2026-11-26.mp3" type="audio/mpeg" length="39008591" />
@@ -247,14 +255,7 @@
       <itunes:duration>4772</itunes:duration>
       <guid>viewpoints-zhenglongfengpei-2026-09-21</guid>
     </item>
-    <item>
-      <title>AI Daily Brief — 7 Ways How We Use AI Is Changing (2026-09-20)</title>
-      <description>The Sunday Take: the way we use AI is being rewritten — seven patterns converging at once, and they look likely to stick. Prompt engineers became context engineers became harness engineers became loop engineers — not silly buzzwords but a collective journey of figuring out a brand-new technology. One: interfaces radically simplifying — Meta's Muse winning power users and seventy-year-old dads alike (a contract created, updated, and emailed to a customer entirely through texts; Alexander Wang's 'make something that just worked'), and Anthropic collapsing Cowork, Chat, and Design into one Claude after Mike Krieger's 'people aren't sure which product to start with.' Two: monothreads replacing the handoff document — Codex compaction changed everything (Nick Baumann's three-week-old thread checking Slack, Gmail, and PRs hourly; Claude Projects and Cursor's coordinator agent making it official; Boris Cherny just sends thoughts as they come; the show's own website runs on a single Claude Code thread). Three: the chatbot quietly becoming an agent fleet manager — Ethan Mollick: it 'basically creates an organization to solve your issues,' with Gmail turning into a database. Four: voice as table stakes the moment agents could act (Grok Bot, GPT Live 1 mid-workout voice coding, Gemini 3.8 Live, Devin Voice). Five: we set goals and design loops instead of writing prompts — Steinberger: 'you shouldn't be prompting coding agents anymore. You should be designing loops that prompt your agents,' with quantifiable success criteria. Six: the multi-model personal stack from early-adopter alpha to cost requirement (Fable 5.1 cost hacks; beware the sub-agent burn torching usage caps; simplicity colliding with cost discipline). Seven: agents from individual silos to shared team infrastructure — Claude Tag's channel-level agents, XYZ's Mio ('the first AI employee your whole team shares,' thousands of hours saved in beta), and Mollick on multiplayer AI as more org design than engineering. Two-host dialogue (Jessica + Echo), approximately 9.5 minutes. Original episode published September 20, 2026.</description>
-      <enclosure url="https://media.ahbeng.xyz/episodes/ai-daily-brief-2026-09-20.mp3" type="audio/mpeg" length="4589652" />
-      <pubDate>Tue, 22 Sep 2026 06:50:00 +1100</pubDate>
-      <itunes:duration>574</itunes:duration>
-      <guid>ai-daily-brief-2026-09-20</guid>
-    </item>
+    
     
                         </channel>
 </rss>
