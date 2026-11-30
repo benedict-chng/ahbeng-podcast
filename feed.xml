@@ -14,8 +14,16 @@
     </image>
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Sat, 28 Nov 2026 13:14:46 +1100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:35:30 +1100</lastBuildDate>
         <item>
+      <title>觀點 — '26.11.30【觀點│正經龍鳳配】國民黨輸得不冤！ (2026-11-30)</title>
+      <description>Raw episode from 觀點's YouTube channel (published 30 Nov 2026): 主持人：唐湘龍 ╳ 陳鳳馨 主題：國民黨輸得不冤！ 節目直播時間：週一、週四 早上9點30分 本集播出日期：2026.11.30 #正經龍鳳配 #陳鳳馨 #唐湘龍 ​⁠@News98 @飛碟電台uforadio ----- 按讚【觀點】FB：https://www.facebook.com/AllTheBestViewpoint 訂閱【觀點】YouTube頻道：https://www.youtube.com/c/觀點 Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/GHutFO_yJSs</description>
+      <enclosure url="https://media.ahbeng.xyz/episodes/-26-11-30-2026-11-30.mp3" type="audio/mpeg" length="42896656" />
+      <pubDate>Mon, 30 Nov 2026 17:35:30 +1100</pubDate>
+      <itunes:duration>5362</itunes:duration>
+      <guid>-26-11-30-2026-11-30</guid>
+    </item>
+    <item>
       <title>觀點 — '26.11.26【觀點│亮劍台灣】EP197 美台鷹派重挫 黃仁勳綠翻車 (2026-11-26)</title>
       <description>Raw episode from 觀點's YouTube channel (published 26 Nov 2026): 主持人：郭正亮 主題：美台鷹派重挫 黃仁勳綠翻車 節目直播時間：週四 早上11點30分 本集播出日期：2026.11.26 郭正亮【觀點】直播： 週一 11點30分【亮點交鋒】談國際 週四 11點30分【亮劍台灣】談台灣 #郭正亮 #亮劍台灣 #觀點 ----- 按讚【觀點】FB：https://www.facebook.com/AllTheBestViewpoint 訂閱【觀點】YouTube頻道：https://www.youtube.com/c/觀點 Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/Gtn6PsoFtsE</description>
       <enclosure url="https://media.ahbeng.xyz/episodes/-26-11-26-ep197-2026-11-26.mp3" type="audio/mpeg" length="37937780" />
@@ -247,14 +255,7 @@
       <itunes:duration>745</itunes:duration>
       <guid>ai-daily-brief-2026-09-21</guid>
     </item>
-    <item>
-      <title>觀點│正經龍鳵配 — 習近平訪美！60 年最高規格！(2026-09-21)</title>
-      <description>26.09.21【觀點│正經龍鳵配】習近平訪美！60 年最高規格！ Chinese-language geopolitical analysis from the Viewpoints channel (觀點/畫龍點睛). This episode: Xi Jinping visits the United States ahead of the Trump–Xi summit — billed as the highest-protocol China–US meeting in 60 years. Audio extracted from the original YouTube live stream, published as-is. Approx 1 hour 20 minutes.</description>
-      <enclosure url="https://media.ahbeng.xyz/episodes/viewpoints-zhenglongfengpei-2026-09-21.mp3" type="audio/mpeg" length="38177061" />
-      <pubDate>Tue, 22 Sep 2026 08:10:00 +1000</pubDate>
-      <itunes:duration>4772</itunes:duration>
-      <guid>viewpoints-zhenglongfengpei-2026-09-21</guid>
-    </item>
+    
     
     
                         </channel>
