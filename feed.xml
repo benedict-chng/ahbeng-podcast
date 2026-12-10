@@ -14,8 +14,16 @@
     </image>
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 10 Dec 2026 16:51:18 +1100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:51:49 +1100</lastBuildDate>
         <item>
+      <title>Sean Foo — America's Unthinkable Ultimatum Exposes its Biggest Panic (2026-12-09)</title>
+      <description>Raw episode from Sean Foo's YouTube channel (published 9 Dec 2026): 📍Buy Gold &amp; Silver At A Discount: https://bit.ly/IPM-Sean-Foo-Gold - Just use the code: SEANFOO at checkout (limited to the 1st order) Bessent just issued an unthinkable ultimatum to Iran, but is it really about winning the war? The real agenda here is to prevent or convince the… Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/8lgeYB6EVk4</description>
+      <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-america-s-unthinkable-ultimatum-exposes-its-2026-12-09.mp3" type="audio/mpeg" length="7995811" />
+      <pubDate>Thu, 10 Dec 2026 16:51:49 +1100</pubDate>
+      <itunes:duration>999</itunes:duration>
+      <guid>sean-foo-america-s-unthinkable-ultimatum-exposes-its-2026-12-09</guid>
+    </item>
+    <item>
       <title>Sean Foo — US Bond Market’s Final Lifeline Just Collapsed (2026-12-09)</title>
       <description>Raw episode from Sean Foo's YouTube channel (published 9 Dec 2026): Use the code SEANFOO at https://www.indigopreciousmetals.com/?utm_source=SeanFoo to buy gold &amp; silver at a discount! (limited to the 1st order) The bitcoin collapse doesn't just affect crypto investors, it heralds the end of Bessent's stablecoin scheme to save the US Treasury… Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/Lx08DeubFj8</description>
       <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-us-bond-market-s-final-lifeline-2026-12-09.mp3" type="audio/mpeg" length="7804594" />
@@ -247,14 +255,7 @@
       <itunes:duration>601</itunes:duration>
       <guid>openai-devday-2026-09-30</guid>
     </item>
-    <item>
-      <title>AI Daily Brief — How to Build Team Agents (2026-09-29)</title>
-      <description>An operator's cut with Nufar Gaspar on the shift from solo agents to team agents — shared, multiplayer AI that lives between people. The motivation: the person who can't take vacation (knows the pricing exceptions, gets called on holiday, takes a piece of the company when they leave) and work nobody fully owns (sales promises vs marketing messaging vs customer success, discovered weeks before renewal). The three-step pattern at AI-forward companies: personal agents, then agent sprawl (overlapping work, one-person maintenance, agents that die with their owner), then consolidation into team agents — Every moved from per-employee agents to shared team agents by May, Sierra merged its specialists into one, Shopify runs an internal team agent. Definition: one agent, many people, shared knowledge, shared memory, one configuration — not the same as a skill library. The dial: private agents (nobody should sound like you), shared knowledge with private agents (every salesperson's own voice, one shared picture of the customer), or full team agents. Four archetypes: the expert agent (lowest-hanging fruit, good redundancy, but job insecurity for the expert), the common work agent (three people built the same agent), the bridge agent (handoffs break; spans sales, solutions, success, delivery), and the chief of staff (decisions, commitments, status, onboarding). Three signs to wait: taste beats standards, nobody can own the knowledge (drift within days), and it complicates more than it simplifies — sensitive data is a design question, not a blocker. Five design decisions: what it does (serve roles, broad scope, a real don'ts list, start narrow), where it lives (shared folder, vendor-ready like Claude Tag or ChatGPT Workspace Agent, or self-hosted like OpenClaw or Hermes; check who sees conversations and where learning lives — never across customers; pick what two people will use this week), what it knows (collect, refine, approve, maintain — you will find five versions of the truth), what it can touch (act as the asker, its own account, or never one person's login; who can ask it — a pricing agent in a 40-person channel with contractors; where the answer lands — Claude in Slack doesn't consider who else is in the channel), and how you run it (one owner, rules of engagement, decisions where it can see them, keep watching). Build-versus-wait: the heavy lifting is always configuration and knowledge curation — your moat is what the big vendors can't tap into. Two-host dialogue (Jessica + Echo), approximately 10 minutes. Original episode published September 29, 2026.</description>
-      <enclosure url="https://media.ahbeng.xyz/episodes/team-agents-2026-09-29.mp3" type="audio/mpeg" length="4927572" />
-      <pubDate>Thu, 01 Oct 2026 06:40:00 +1100</pubDate>
-      <itunes:duration>616</itunes:duration>
-      <guid>ai-daily-brief-team-agents-2026-09-29</guid>
-    </item>
+    
     
     
     
