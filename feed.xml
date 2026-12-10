@@ -14,8 +14,16 @@
     </image>
     <itunes:category text="Technology" />
     <itunes:explicit>false</itunes:explicit>
-    <lastBuildDate>Thu, 10 Dec 2026 16:51:49 +1100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 16:52:24 +1100</lastBuildDate>
         <item>
+      <title>Sean Foo — Unthinkable: EU Orders Russia “WITHDRAW First” as Industries Shut Down (2026-12-10)</title>
+      <description>Raw episode from Sean Foo's YouTube channel (published 10 Dec 2026): 📍Buy Gold &amp; Silver At A Discount: https://bit.ly/IPM-Sean-Foo-Gold - Just use the code: SEANFOO at checkout (limited to the 1st order) Bessent just declared that Iran's oil revenue will collapse completely. However, even if this is true, the damage done on the US economy is… Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/AvqpIHQPEbo</description>
+      <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-unthinkable-eu-orders-russia-withdraw-first-2026-12-10.mp3" type="audio/mpeg" length="7535429" />
+      <pubDate>Thu, 10 Dec 2026 16:52:24 +1100</pubDate>
+      <itunes:duration>942</itunes:duration>
+      <guid>sean-foo-unthinkable-eu-orders-russia-withdraw-first-2026-12-10</guid>
+    </item>
+    <item>
       <title>Sean Foo — America's Unthinkable Ultimatum Exposes its Biggest Panic (2026-12-09)</title>
       <description>Raw episode from Sean Foo's YouTube channel (published 9 Dec 2026): 📍Buy Gold &amp; Silver At A Discount: https://bit.ly/IPM-Sean-Foo-Gold - Just use the code: SEANFOO at checkout (limited to the 1st order) Bessent just issued an unthinkable ultimatum to Iran, but is it really about winning the war? The real agenda here is to prevent or convince the… Published as-is from YouTube audio, re-encoded 64 kbps mono. Source: https://youtu.be/8lgeYB6EVk4</description>
       <enclosure url="https://media.ahbeng.xyz/episodes/sean-foo-america-s-unthinkable-ultimatum-exposes-its-2026-12-09.mp3" type="audio/mpeg" length="7995811" />
@@ -247,14 +255,7 @@
       <itunes:duration>634</itunes:duration>
       <guid>gemini4-argon-2026-10-01</guid>
     </item>
-    <item>
-      <title>AI Daily Brief — The Most Important New AI Tools from OpenAI DevDay (2026-09-30)</title>
-      <description>OpenAI's biggest DevDay ever — 20+ launches and announcements, with Astra-era models pulling the 2027 roadmap into 2026. By the numbers: 40,000 apps Dots can work across on its own cloud computer; GPT-6.1 Sol's 75.2% DeepSUI score edging Astra's best at 13% of Astra's cost (a third the cost of 6 Sol); 1.2B weekly ChatGPT users opened to plugin-extension developers; a new $500/month tier with 25× Plus usage; 8× Ultra Fast Mode token speedup in Codex; and a 50% effective usage reduction on the reopened $200 Pro tier. Dots: persistent always-on agents with a text-message interface, voice calls, Teams and Slack — GPT-6 Astra under the hood (a first for a first-party personal agent), one dot per user, no free tier (vs Muse's free), early verdict 'flashes of excellence, plenty of bugs,' more coworker than companion, shining in Slack. The Decisions API: a Luna variant mimicking Jev's rapid judgment, 10× faster than the Responses API, with visual inputs Jev can't handle — judgment models becoming a fundamental primitive. Space: the AI-native Google Drive where teams and agents share docs, decks and automations — power users' instant verdict: Dots overhyped, Space underhyped (native documents have no lag). GPT-6.1 Sol: medium beats 6 Sol on max, OSWorld 71.4% near Astra's 73.5% at a fraction of the cost, Artificial Analysis scores it 52 but the most cost-efficient model for its performance — and max effort settings now hurt, with models overthinking. Plus: GPT-6.1 Astra scrapped over safety concerns (Saachi Jain: 'there's a trade-off'), plugin extensions and the 'teaching your partner how to do your job' question, sign in with ChatGPT as a pricing story (Jackie Luo: individuals stop double-paying for tokens; Anthropic will likely need to follow), compute constraints real/present/permanent, Codex going always-on in the cloud, Private Intelligence zero-data-retention, and the sleeper hit — an open-weight model marketplace via Base10 that protects OpenAI's moat. The one idea: DevDay didn't reveal a new direction, it confirmed the one we're on — cheap good-enough models, persistent agents, and AI going multiplayer. Two-host dialogue (Jessica + Echo), approximately 10 minutes. Original episode published September 30, 2026.</description>
-      <enclosure url="https://media.ahbeng.xyz/episodes/openai-devday-2026-09-30.mp3" type="audio/mpeg" length="4811380" />
-      <pubDate>Fri, 02 Oct 2026 06:50:00 +1100</pubDate>
-      <itunes:duration>601</itunes:duration>
-      <guid>openai-devday-2026-09-30</guid>
-    </item>
+    
     
     
     
